@@ -50,5 +50,3 @@ sister.paintPicture();
 * NE čísla na začátku
 * NE mezery nebo pomlčky v názvech
 
-
-

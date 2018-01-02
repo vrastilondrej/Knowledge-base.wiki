@@ -64,5 +64,29 @@ donuts.forEach(function(word, num, all) {
 });
 
 ```
+# jQuery
+## you.toggleClass()
+```js
+var featuredArticle;
+
+featuredArticle = $( ".featured" ).toggleClass( "featured" );
+```
+
+## Toggling Classes
+```js
+var article2, article3;
+article2 = $( ".featured" );
+article3 = article2.next();
+article2.toggleClass( "featured" );
+article3.toggleClass( "featured" );
+
+```
+## Changing Attributes
+```js
+// Start with this variable!
+var navList ;
+navList = $("#nav ul li a").first();
+navList.attr("href", "#1");
 
 
+```
