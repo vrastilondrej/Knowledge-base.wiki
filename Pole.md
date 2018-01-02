@@ -13,8 +13,6 @@ donuts.forEach(function(donut) {
 });
 ```
 
-***
-
 **Je možné použít tři parametry:**
 ```js
 words = ["cat", "in", "hat"];
@@ -30,3 +28,14 @@ Word 2 in cat,in,hat is hat
 ```
 !!! Pro změnu prvku v poli je potřeba použít metodu _názevpole[index]_
 ***
+## map()
+Vytvoří nové pole a zároveň aplikuje definovanou funkci
+```js
+var donuts = ["jelly donut", "chocolate donut", "glazed donut"];
+
+var improvedDonuts = donuts.map(function(donut) {
+  donut += " hole";
+  donut = donut.toUpperCase();
+  return donut;
+});
+```
