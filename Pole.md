@@ -1,6 +1,4 @@
 
-***
-
 ## forEach()
 Funkce, která změní každý prvek v poli
 
@@ -15,6 +13,8 @@ donuts.forEach(function(donut) {
 });
 ```
 
+***
+
 **Je možné použít tři parametry:**
 ```js
 words = ["cat", "in", "hat"];
@@ -22,7 +22,6 @@ words.forEach(function(word, num, all) {
   console.log("Word " + num + " in " + all.toString() + " is " + word);
 });
 ```
-
 Prints:
 ```js
 Word 0 in cat,in,hat is cat
