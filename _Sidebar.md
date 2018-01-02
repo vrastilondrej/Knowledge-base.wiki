@@ -4,6 +4,6 @@
 * [map()](https://github.com/vrastilondrej/JSdoc/wiki/Pole#map)
 * [2D pole](https://github.com/vrastilondrej/JSdoc/wiki/Pole#pole-v-poli)
 ### [Ostatní](https://github.com/vrastilondrej/JSdoc/wiki/Ostatn%C3%AD)
-* [Ostatní](https://github.com/vrastilondrej/JSdoc/wiki/Ostatn%C3%AD#typeof)
+* [typeof](https://github.com/vrastilondrej/JSdoc/wiki/Ostatn%C3%AD#typeof)
 
 
