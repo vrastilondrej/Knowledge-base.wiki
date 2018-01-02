@@ -28,7 +28,7 @@ console.log(savingsAccount.printAccountSummary());
 
 
 ````
-## Quiz: Facebook Friends (7-5)
+## Facebook Friends (7-5)
 ````js
 var facebookProfile = {
     name: "Ondřej Vraštil",
