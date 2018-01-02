@@ -5,7 +5,7 @@
 * [2D pole](https://github.com/vrastilondrej/JSdoc/wiki/Pole#pole-v-poli)
 ### [Objekty](https://github.com/vrastilondrej/JSdoc/wiki/Objekty)
 * [Objekt-literal notation](https://github.com/vrastilondrej/JSdoc/wiki/Objekty#object-literal-notation)
-* [Objekt-literal notation](https://github.com/vrastilondrej/JSdoc/wiki/Objekty#metody)
+* [Metody](https://github.com/vrastilondrej/JSdoc/wiki/Objekty#metody)
 * [Naming conventions](https://github.com/vrastilondrej/JSdoc/wiki/Objekty#NamingConventions)
 *
 ### [Ostatní](https://github.com/vrastilondrej/JSdoc/wiki/Ostatn%C3%AD)
