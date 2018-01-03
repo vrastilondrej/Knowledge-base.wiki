@@ -6,7 +6,7 @@
  - [.remove()](#remove)
  - [.append(), .prepend(), .insertBefore(), .insertAfter()](#append-prepend-insertbefore-insertafter)
  - [Funkce](#funkce)
-## Selektory
+### Selektory
 
 ````js
 $("tag" ); //tag
@@ -14,11 +14,11 @@ $( ".myClass" ); //class
 $( "#myId" ); //ID
 ````
 ***
-## Traversing and filtering
+### Traversing and filtering
 <http://api.jquery.com/category/traversing/>
 <http://api.jquery.com/category/traversing/filtering/>
 ***
-## Toggle Class
+###  Toggle Class
 [link](http://api.jquery.com/toggleclass/)
 Přidá nebo vezme konkrétní třídu 
 ```js
@@ -27,7 +27,7 @@ var featuredArticle;
 featuredArticle = $( ".featured" ).toggleClass( "featured" );
 ```
 ***
-## .attr()
+###  .attr()
 Přečte nebo změní atribut elementu (Get the value of an attribute for the first element in the set of matched elements or set one or more attributes for every matched element.)
 ```js
 // Start with this variable!
@@ -38,7 +38,7 @@ navList.attr("href", "#1");
 
 ```
 ***
-## .css()
+###  .css()
 Description: Set one or more CSS properties for the set of matched elements.
 ```js
 articleItems = $( ".article-item" );
@@ -46,33 +46,33 @@ articleItems.css("font-size","20px");
 
 ```
 ***
-## .html(), .text(), value()
+###  .html(), .text(), value()
 Zobrazí html, text nebo hodnotu elementu, případně ji změní
 ***
 
-## .remove()
+###  .remove()
 Odstraní vybraný element
 ***
-## .append(), .prepend(), .insertBefore(), .insertAfter()
-###.append()
+###  .append(), .prepend(), .insertBefore(), .insertAfter()
+.append()
 Vloží element **na začátek** vybraného elementu 
 ```js
 $( "#family2" ).append( "<div id='bruce'><h2>Bruce</h2></div>" );
 
 ```
-###.prepend(),
+.prepend(),
 Vloží element **na konec** vybraného elementu
-###.insertBefore()
+.insertBefore()
 Vloží element **před** vybraný element jako jeho sourozence
 !! nejdříve co přidávám, pak teprve před co
 ```js
 $("<div id='family2'><h1>Family2</h1></div>").insertAfter("#family1");
 
 ```
-###.insertAfter()
+.insertAfter()
 Vloží element **za** vybraný element jako jeho sourozence
 ***
-## Funkce
+###  Funkce
 ```js
 function someFunction() {
     // Do interesting things
