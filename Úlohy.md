@@ -159,3 +159,12 @@ $(function() {
     articleItems.attr("src", "150.jpg");
 })
 ```
+
+# Events
+## jQuery Event Listener
+```js
+$( "#my-button" ).on( "click", function() {
+  $( "#my-button" ).remove();
+  $( "body" ).toggleClass("success");
+});
+```

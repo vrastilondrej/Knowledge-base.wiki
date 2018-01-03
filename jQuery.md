@@ -52,6 +52,11 @@ Zobrazí html, text nebo hodnotu elementu, případně ji změní
 
 ###  `.remove()`
 Odstraní vybraný element
+```js
+var articleItems;
+
+articleItems = $( ".article-list li ul" ).remove();
+```
 ***
 ###  `.append(), .prepend(), .insertBefore(), .insertAfter()`
 `.append()`
@@ -93,3 +98,58 @@ Lze využít pro monitorování eventů na určitém elementu
 ```js
 monitorEvents(document.body);
 ```
+### Event listener
+základní funkce
+
+```js
+
+//$( "Jaký element kontroluji " ).on( "poslouchaný event, function() {  Spuštěná funkce});
+$( "#dataTable tbody tr" ).on( "click", function() {
+  console.log( $( this ).text() );
+});
+
+```
+### The Event Object
+Objekt se může vybírat i pomocí eventu, např. tento kod změní pouze ten article, na který se klikne:
+```js
+$( 'article' ).on( 'click', function( evt ) {
+    $( evt.target ).css( 'background', 'red' );
+});
+```
+Můžu také zabránit defalutnímu chování (např. přechod na link)
+```js
+$( '#myAnchor' ).on( 'click', function( evt ) {
+    evt.preventDefault();
+    console.log( 'You clicked a link!' );
+});
+
+```
+[odkaz](https://api.jquery.com/category/events/event-object/)
+
+### Event Delegation
+Dobrá praxe je nenastavovat event listener na konkrétní objekty - v průběhu se mohou přidat další. Lepší je nastavit na rodiče a "poslouchat" děti
+```js
+$( '.container' ).on( 'click', 'article', function() { … });
+// nebo
+// lepší než:
+$( '#rooms li' ).on( 'click', function() {
+    ...
+});
+//je:
+$( '#rooms' ).on( 'click', 'li', function() {
+    ...
+});
+```
+
+- jQuery
+    - [Selektory](#selektory)
+    - [Traversing and filtering](#traversing-and-filtering)
+    - [Toggle Class](#toggle-class)
+    - [`.attr()`](#attr)
+    - [`.css()`](#css)
+    - [`.html(), .text(), value()`](#html-text-value)
+    - [`.remove()`](#remove)
+    - [`.append(), .prepend(), .insertBefore(), .insertAfter()`](#append-prepend-insertbefore-insertafter)
+     - [Funkce](#funkce)
+ - [Event Listeners](#event-listeners)
+     - [`monitorEvents()`](#monitorevents)
