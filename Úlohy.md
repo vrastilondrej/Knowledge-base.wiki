@@ -152,3 +152,10 @@ function numberAdder(){
 }
 $('p').each(numberAdder);
 ```
+## $(function)
+```js
+$(function() {
+    articleItems = $(".article-item img");
+    articleItems.attr("src", "150.jpg");
+})
+```
