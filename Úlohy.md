@@ -90,3 +90,65 @@ navList.attr("href", "#1");
 
 
 ```
+
+## Modifying CSS
+```js
+var articleItems;
+
+articleItems = $( ".article-item" );
+articleItems.css("font-size","20px");
+
+```
+## Collecting Values
+
+```js
+$('#input').on('change', function() {
+    var val = $( "input" );
+    var chng = val.next();
+    chng.text(val.val());
+});
+```
+
+##Removing DOM Elements
+```js
+var articleItems;
+
+articleItems = $( ".article-list li ul" ).remove();
+```
+
+## Build a DOM (Family) Tree!
+```js
+$("<div id='family2'><h1>Family2</h1></div>").insertAfter("#family1");
+$( "#family2" ).append( "<div id='bruce'><h2>Bruce</h2></div>" );
+$( "#bruce" ).append( "<div id='madison'><h3>Madison</h3></div>" );
+$( "#bruce" ).append( "<div id='hunter'><h3>Hunter</h3></div>" );
+
+//alternativní řešení
+family1 = $("#family1");
+family2 = $("<div id='family2'><h1>Family 2</h1></div>");
+bruce = $("<div id='bruce'><h2>Bruce</h2></div>");
+madison = $("<div id='madison'><h3>Madison</h3></div>");
+hunter = $("<div id='hunter'><h3>Hunter</h3></div>")
+
+family2.insertAfter(family1);
+family2.append(bruce);
+bruce.append(madison);
+bruce.append(hunter);
+```
+
+## Iterating with Each
+```js
+$( "p" ).each(function( index ) {
+  $(this).append(($(this).text().length));
+});
+
+
+//alternativní řešení
+function numberAdder(){
+    var text, number;
+    text = $(this).text();
+    number = text.length;
+    $(this).text(text + " " + number );
+}
+$('p').each(numberAdder);
+```
