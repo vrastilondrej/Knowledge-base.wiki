@@ -1,3 +1,11 @@
+ - [Selektory](#selektory)
+ - [Traversing and filtering](#traversing-and-filtering)
+ - [Toggle Class](#toggle-class)
+ - [.css()](#css)
+ - [.html(), .text(), value()](#html-text-value)
+ - [.remove()](#remove)
+ - [.append(), .prepend(), .insertBefore(), .insertAfter()](#append-prepend-insertbefore-insertafter)
+ - [Funkce](#funkce)
 ## Selektory
 
 ````js
@@ -19,7 +27,7 @@ var featuredArticle;
 featuredArticle = $( ".featured" ).toggleClass( "featured" );
 ```
 ***
-##.attr()
+## .attr()
 Přečte nebo změní atribut elementu (Get the value of an attribute for the first element in the set of matched elements or set one or more attributes for every matched element.)
 ```js
 // Start with this variable!
@@ -79,11 +87,3 @@ $(function(){
 
 ```
 ***
- - [Selektory](#selektory)
- - [Traversing and filtering](#traversing-and-filtering)
- - [Toggle Class](#toggle-class)
- - [.css()](#css)
- - [.html(), .text(), value()](#html-text-value)
- - [.remove()](#remove)
- - [.append(), .prepend(), .insertBefore(), .insertAfter()](#append-prepend-insertbefore-insertafter)
- - [Funkce](#funkce)
